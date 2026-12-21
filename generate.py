@@ -904,7 +904,7 @@ for slug, area_name in regions_data:
     )
 
     profile = SEO_PROFILES.get(slug)
-    page_title = profile["title"] if profile else f"Roller Shutter {area_name} | Installation & Repair (From {PRICE_FROM})"
+    page_title = profile["title"] if profile else f"{area_name} Roller Shutter 017-431 5233 CALL HTK Pintu Shutter 卷门"
     page_desc = profile["description"] if profile else f"Roller shutter installation (from {PRICE_FROM}), urgent repair & automated motor service in {area_name}, Selangor & KL. Call or WhatsApp {PHONE_DISPLAY}."
     page_h1 = profile["h1"] if profile else f"Roller Shutter Installation &amp; Repair in {area_name}"
     hero_lead = profile["lead"] if profile else f"Professional roller shutter installation, automated motor repairs, and urgent repair for commercial shoplots, factories, and properties in <strong>{area_name}</strong>."
